@@ -10,5 +10,5 @@ data/
 tmp/
 output/
 models/
-.env
+.env 
 .env.*
