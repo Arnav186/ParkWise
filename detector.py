@@ -5,7 +5,7 @@ import pickle
 from pathlib import Path
 
 import cv2
-import numpy as np
+import numpy as np 
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_VIDEO = ROOT / "input_video" / "parking_space.mp4"
