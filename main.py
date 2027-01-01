@@ -8,7 +8,7 @@ import cv2
 from detector import DEFAULT_VIDEO, ParkingDetector
 
 
-def main():
+def main(): 
     parser = argparse.ArgumentParser(description="YOLO parking space detector")
     parser.add_argument("--source", default=str(DEFAULT_VIDEO), help="Video path or camera index")
     parser.add_argument("--headless", action="store_true", help="Process without an OpenCV window")
